@@ -25,7 +25,8 @@ binding = "OAUTH_KV"
 [vars]
 # Write tools are off. Change to "false" to let your assistant create, edit
 # and delete YNAB transactions, categories and other records.
-YNAB_READ_ONLY = "true"
+YNAB_READ_ONLY = "false"
+YNAB_PLAN_ID = "39921df1-97ca-4022-b30e-21c88176679e"
 # Sign-in grants go only to claude.ai and loopback (local) clients. To connect
 # another remote MCP client, add its callback URL here, or clear the value to
 # rely on the approval page alone. See DEPLOY.md, "Restricting redirects".
